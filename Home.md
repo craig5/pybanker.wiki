@@ -1,3 +1,3 @@
-h2. What is it?
+## Overview
 
-Testing...
+Simple command line tool to manage your personal finances.
